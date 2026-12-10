@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bases de datos para videojuegos</title>
+<meta name="description" content="Bases de datos para videojuegos: modelado, diseño, implementación, guardado de partidas y proyecto final.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <span class="orb o1"></span><span class="orb o2"></span>
+  <div class="hero-text">
+    <p class="by">Docente: Ingeniero de Software Andres Felipe Osorio Quintero</p>
+    <h1>Bases de datos para videojuegos</h1>
+    <p class="lead">Dónde viven los jugadores, los objetos y las partidas. Explora cada módulo, prueba los ejemplos y manipula una tabla real de jugadores aquí mismo.</p>
+    <nav class="jump" id="jump" aria-label="Módulos"></nav>
+  </div>
+  <div class="db">
+    <p class="sql" id="sql" aria-live="polite">SELECT * FROM jugadores;</p>
+    <table>
+      <thead><tr><th>id</th><th>nombre</th><th>nivel</th><th>puntaje</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div class="tools">
+      <button type="button" id="bIns">INSERT</button>
+      <button type="button" id="bUpd">UPDATE</button>
+      <button type="button" id="bSel">SELECT ordenado</button>
+      <button type="button" id="bDel">DELETE</button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<footer>
+  <a class="cta" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completo</a>
+  <p>Ingeniero de Software Andres Felipe Osorio Quintero</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
